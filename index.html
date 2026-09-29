@@ -17,7 +17,9 @@
     <form id="add-form" class="add-form" autocomplete="off">
       <label for="new-task" class="visually-hidden">New task</label>
       <input id="new-task" type="text" placeholder="What needs doing?" maxlength="200" required>
-      <button type="submit">Add task</button>
+      <button type="submit" aria-label="Add task">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5"/><path d="M5 12l7-7 7 7"/></svg>
+      </button>
     </form>
 
     <ul id="task-list" class="task-list"></ul>
