@@ -15,3 +15,7 @@ Plain HTML, CSS, and JavaScript. No framework, no build step, no backend.
 ## Project notes
 
 Work on this project follows the rules in [agents.md](agents.md).
+
+## Deployement URL:
+
+https://todoapphng15.vercel.app/
