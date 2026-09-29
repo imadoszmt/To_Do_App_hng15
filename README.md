@@ -2,7 +2,7 @@
 
 A simple todo list. Add, complete, edit, and delete tasks. Tasks are saved in your browser, so they are still there after a refresh.
 
-**Live site:** _add your URL here after deploying_
+**Live site:** https://todoapphng15.vercel.app/
 
 ## Run it locally
 
